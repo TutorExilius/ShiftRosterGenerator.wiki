@@ -1,4 +1,4 @@
-# Welcome to the ShiftRosterGenerator wiki!
+# Welcome to the Shift Roster Generator wiki!
 
 This Wiki-Page will show you how to use the Shift Roster Generator.
 
