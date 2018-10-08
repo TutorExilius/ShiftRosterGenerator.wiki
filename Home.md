@@ -13,6 +13,7 @@ This Wiki-Page will show you how to use the Shift Roster Generator.
 ![Save-As .CSV File](http://nazimkaya.de/images/github/shiftrostergenerator_wiki/2.jpg)
 
 In this example, we saved the table-sheet (excel, openoffice, libeoffice, etc.) as "ShiftPlan_Candidates.csv".
+**Please make shure, that a SEMICOLON-SEPERATED .CSV File will be generated!**
 
 ### Open a terminal and start executable by adding two arguments like:
 
