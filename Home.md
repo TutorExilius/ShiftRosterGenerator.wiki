@@ -43,7 +43,7 @@ Your shift plan is generated and the candidates should be fair distributed.
 
 There are two reported bugs:
 
-**1.** Please don't use double quotes in your sheet. the application don't support double quotes as data value. The us of double quotes leads to incorrect results!
+**1.** Please don't use double quotes in your sheet. the application don't support double quotes as data value. The use of double quotes leads to incorrect results!
 
 **2.** Please don't use newlines in the last column of a row. The application accepts newlines in each column, but newlines in the last column leads to incorrect results.
 
