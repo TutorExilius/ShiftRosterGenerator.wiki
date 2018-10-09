@@ -31,7 +31,7 @@ If you prefer the result of generation in standard output of the terminal, you c
 
 ![Start application in terminal with one argument](http://nazimkaya.de/images/github/shiftrostergenerator_wiki/5.jpg)
 
-You will see the result as .CSV structure. By using pipes, you can redirect the output into a file. Your output file should end with .csv so your OS will recognize it as a file, which can be opened by a spreadsheet program.
+You will see the result in the terminal as .CSV structure. By using pipes, you can redirect the output into a file. Your output file should end with .csv so your OS will recognize it as a file, which can be opened by a spreadsheet program.
 
 ### If you open the result .CSV File, you will see a sheet like:
 
