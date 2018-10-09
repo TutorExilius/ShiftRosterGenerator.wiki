@@ -41,6 +41,8 @@ Your shift plan is generated and the candidates should be fair distributed.
 
 ## Sheet-Structure
 
+![Data Structure explained](http://nazimkaya.de/images/github/shiftrostergenerator_wiki/1_2.jpg)https://github.com/TutorExilius/ShiftRosterGenerator/wiki/_new
+
 Your sheet need a fix defined structure:
 
 - the first line of your sheet must contain the column-titles
