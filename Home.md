@@ -39,7 +39,7 @@ You will see the result as .CSV structure. By using pipes, you can redirect the 
 
 Your shift plan is generated and the candidates should be fair distributed.
 
-## CSV /Sheet) Structure
+## Sheet-Structure
 
 Your sheet need a fix defined structure:
 
