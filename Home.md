@@ -43,11 +43,11 @@ Your shift plan is generated and the candidates should be fair distributed.
 
 Your sheet need a fix defined structure:
 
-- the first line of your sheet must contain the columnt titles
+- the first line of your sheet must contain the column-titles
 
 - the first column of each tow must contain the row-title
 
-- there aren't allowed data outside the range of your sheet. The column- and row-titles are spanning the table-range. Data are allowed in that spanned range only. Data outside of that range will lead to incorrect results! So make shure, that every data has a column- and a row title.
+- there aren't allowed data outside the range of your sheet. The column- and row-titles are spanning the table-range. Data are allowed in that spanned range only. Data outside of that range will lead to incorrect results! So make shure, that every data has a column- and a row-title.
 
 There are three reported bugs:
 
